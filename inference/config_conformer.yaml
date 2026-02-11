@@ -1,0 +1,15 @@
+model_type: "conformer"
+conformer:
+  emb_size: 40
+  token_size: 72
+  depth: 4
+
+training:
+  lr: 0.00024
+  num_epochs: 50
+  batch_size: 32
+  pos_weight: [1.0]
+  in_channels: 12
+
+paths:
+  checkpoint_path: 'absolute\path\to\your\checkpoints\checkpoints\conformer_75augmentation_epoch49.ckpt'

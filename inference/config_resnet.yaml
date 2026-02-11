@@ -1,0 +1,21 @@
+# Resnet architecture configuration for inference
+model_type: "resnet"
+resnet:
+  conv_block: [2, 2, 2, 2]
+  in_channels: 12
+  out_channels: [64, 128, 256, 512]
+  kernel_size: 31
+
+# Training and optimization parameters
+training:
+  lr: 1.64e-05
+  num_epochs: 50
+  batch_size: 128
+  warmup_epochs_ratio: 0.1
+  pos_weight: [1.0]
+  ngpus: 1
+  seed: 124
+
+# path to checkpoint for inference
+paths:
+  checkpoint_path: 'absolute\path\to\your\checkpoints\resnet_75augmentation_epoch49.ckpt'

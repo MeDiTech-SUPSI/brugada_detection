@@ -1,0 +1,19 @@
+model_type: "effnet"
+effnet:
+  depth: [1, 2, 2, 3, 3, 3, 3]
+  channels: [32, 16, 24, 40, 80, 112, 192, 320, 1280]
+  dilation: 1
+  stride: 2
+  expansion: 6
+
+
+training:
+  lr: 0.00025
+  num_epochs: 50
+  batch_size: 32
+  pos_weight: [1.0]
+  in_channels: 12
+
+
+paths:
+  checkpoint_path: 'absolute\path\to\your\checkpoints\checkpoints\effnet_75augmentation_epoch49.ckpt'
